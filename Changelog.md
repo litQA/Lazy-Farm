@@ -1,5 +1,5 @@
 # v0.1.0-beta
-Date: 2026.4.11 丨 Version: Forge 1.20.1
+2026.4.11 丨  Forge 1.20.1
 ## New Content
 - Added **Simple String Duplicator**. Right-click on to turn on or off.
 - Added **Simple Carpet Duplicator**. Right-click on to turn on or off. Hold carpets with different colors to exchange the carpet duplicated.
