@@ -1,6 +1,7 @@
 # v0.2.1-alpha
 2026-4-13 丨 Minecraft Forge 47.4.20
 - [Minecraft Forge 1.20.1] Upgraded the Forge API version dependent from 47.4.18 to 47.4.20.
+- [Minecraft Forge 1.20.1] Bumped ForgeGradle.
 
 # v0.2.0-alpha
 2026-4-12 丨 Minecraft Forge 47.4.18
