@@ -1,5 +1,9 @@
+# v0.2.1-alpha
+2026-4-13 丨 Minecraft Forge 47.4.20
+- [Minecraft Forge 1.20.1] Upgraded the Forge API version dependent from 47.4.18 to 47.4.20.
+
 # v0.2.0-alpha
-2026.4.12 丨 Minecraft Forge 47.4.18
+2026-4-12 丨 Minecraft Forge 47.4.18
 ## New Content
 - Added **Villager Livelihood**. Right-click a villager to catch him to this block. You can store up to 3 villagers in one villager livelihood, and once you catch them, you will never be able to let them out. 
 - Added **Mob Trapcage**. 
@@ -8,7 +12,7 @@
 - Currently, mob trapcages are only supported to catch zombies.
 
 # v0.1.0-alpha
-2026.4.11 丨 Minecraft Forge 47.4.18
+2026-4-11 丨 Minecraft Forge 47.4.18
 ## New Content
 - Added **Simple String Duplicator**. Right-click on to turn on or off.
 - Added **Simple Carpet Duplicator**. Right-click on to turn on or off. Hold carpets with different colors to exchange the carpet duplicated.
